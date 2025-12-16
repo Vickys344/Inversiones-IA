@@ -1,0 +1,106 @@
+/* Animaciones básicas */
+@keyframes fadeIn {
+    from { opacity: 0; transform: translateY(10px); }
+    to { opacity: 1; transform: translateY(0); }
+}
+
+        .animate-fade-in {
+            animation: fadeIn 0.4s ease-out forwards;
+        }
+
+        /* Scrollbar personalizado */
+        ::-webkit-scrollbar {
+            width: 8px;
+            height: 8px;
+        }
+        ::-webkit-scrollbar-track {
+            background: #f1f5f9;
+        }
+        ::-webkit-scrollbar-thumb {
+            background: #cbd5e1;
+            border-radius: 4px;
+        }
+        ::-webkit-scrollbar-thumb:hover {
+            background: #94a3b8;
+        }
+
+        /* Estilos de navegación activa */
+        .nav-btn.active {
+            background-color: #eff6ff; /* blue-50 */
+            color: #2563eb; /* primary (blue-600) */
+            font-weight: 600;
+        }
+        .nav-btn.active svg {
+            stroke: #2563eb;
+            stroke-width: 2.5px;
+        }
+
+/* Estilos para inputs de rango personalizados */
+input[type=range] {
+    -webkit-appearance: none;
+    appearance: none;
+    background: transparent; 
+}
+input[type=range]::-webkit-slider-thumb {
+    -webkit-appearance: none;
+    appearance: none;
+            height: 16px;
+            width: 16px;
+            border-radius: 50%;
+            background: #2563eb;
+            cursor: pointer;
+            margin-top: -6px; 
+            box-shadow: 0 0 0 2px #fff, 0 0 0 4px rgba(37, 99, 235, 0.3);
+        }
+        input[type=range]::-webkit-slider-runnable-track {
+            width: 100%;
+            height: 4px;
+            cursor: pointer;
+            background: #e2e8f0;
+            border-radius: 2px;
+        }
+        input[type=range]:focus::-webkit-slider-thumb {
+            box-shadow: 0 0 0 2px #fff, 0 0 0 4px rgba(37, 99, 235, 0.6);
+        }
+
+        /* Clases utilitarias para el chat */
+        .message-bubble {
+            max-width: 85%;
+            padding: 0.75rem 1rem;
+            border-radius: 1rem;
+            font-size: 0.9rem;
+            line-height: 1.4;
+            position: relative;
+            word-wrap: break-word;
+        }
+        .message-user {
+            background-color: #2563eb;
+            color: white;
+            margin-left: auto;
+            border-bottom-right-radius: 0.25rem;
+        }
+        .message-ai {
+            background-color: white;
+            color: #334155;
+            border: 1px solid #e2e8f0;
+            margin-right: auto;
+            border-bottom-left-radius: 0.25rem;
+        }
+
+        /* Clases para manejo del Sidebar en móvil */
+        .sidebar-open {
+            transform: translateX(0) !important;
+        }
+        @media (max-width: 768px) {
+            #sidebar {
+                position: fixed;
+                left: 0;
+                top: 0;
+                bottom: 0;
+                transform: translateX(-100%);
+                width: 80%;
+                max-width: 300px;
+                box-shadow: 20px 0 25px -5px rgba(0, 0, 0, 0.1);
+            }
+        }
+    
